@@ -29,7 +29,7 @@
 
 ---
 
-### 📊 GitHub Contributions & Activity Dashboard
+### GitHub Contributions & Activity Dashboard
 
 <div align="center">
 
@@ -88,12 +88,12 @@
 
 ---
 
-### 📫 Connect With Me
+### Connect With Me
 
 <div align="center">
 
-- 📧 **Email:** [chrisyabo302@gmail.com](mailto:chrisyabo302@gmail.com)
-- 💼 **LinkedIn:** [linkedin.com/in/christopher-yabo](https://www.linkedin.com/in/christopher-yabo/)
-- 🐙 **GitHub:** [github.com/ty202500368-yabs](https://github.com/ty202500368-yabs)
+-  **Email:** [chrisyabo302@gmail.com](mailto:chrisyabo302@gmail.com)
+-  **LinkedIn:** [linkedin.com/in/christopher-yabo](https://www.linkedin.com/in/christopher-yabo/)
+-  **GitHub:** [github.com/ty202500368-yabs](https://github.com/ty202500368-yabs)
 
 </div>
