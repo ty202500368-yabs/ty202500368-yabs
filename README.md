@@ -9,8 +9,8 @@
   <a href="https://github.com/ty202500368-yabs">
     <img src="https://img.shields.io/badge/GitHub-ty202500368--yabs-1a1b27?style=for-the-badge&logo=github&logoColor=7aa2f7" alt="GitHub" />
   </a>
-  <a href="mailto:ty202500368@wmsu.edu.ph">
-    <img src="https://img.shields.io/badge/Email-ty202500368%40wmsu.edu.ph-1a1b27?style=for-the-badge&logo=gmail&logoColor=f7768e" alt="Email" />
+  <a href="mailto:chrisyabo302@gmail.com">
+    <img src="https://img.shields.io/badge/Email-chrisyabo302@gmail.com-1a1b27?style=for-the-badge&logo=gmail&logoColor=f7768e" alt="Email" />
   </a>
   <a href="https://www.linkedin.com/in/christopher-yabo/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-1a1b27?style=for-the-badge&logo=linkedin&logoColor=7dcfff" alt="LinkedIn" />
@@ -59,6 +59,9 @@
 
 ---
 
+<<<<<<< HEAD
+=======
+
 ### 🛠️ Tech Stack
 
 <div align="center">
@@ -92,7 +95,7 @@
 
 <div align="center">
 
-- 📧 **Email:** [ty202500368@wmsu.edu.ph](mailto:ty202500368@wmsu.edu.ph)
+- 📧 **Email:** [ty202500368@wmsu.edu.ph](mailto:chrisyabo302@gmail.com)
 - 💼 **LinkedIn:** [linkedin.com/in/christopher-yabo](https://www.linkedin.com/in/christopher-yabo/)
 - 🐙 **GitHub:** [github.com/ty202500368-yabs](https://github.com/ty202500368-yabs)
 
