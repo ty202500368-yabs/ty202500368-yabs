@@ -59,39 +59,6 @@
 
 ---
 
-### 🚀 Featured Repositories & Contributions
-
-<div align="center">
-
-<a href="https://github.com/Regz22/Intramural-Sports-Event-Management-System">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Regz22&repo=Intramural-Sports-Event-Management-System&theme=tokyonight&hide_border=true" alt="Intramural Sports Event Management System" />
-</a>
-<a href="https://github.com/ty202500368-yabs/WEBD">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=ty202500368-yabs&repo=WEBD&theme=tokyonight&hide_border=true" alt="WEBD" />
-</a>
-
-<br />
-
-<a href="https://github.com/ty202500368-yabs/intrams-webdev2">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=ty202500368-yabs&repo=intrams-webdev2&theme=tokyonight&hide_border=true" alt="intrams-webdev2" />
-</a>
-<a href="https://github.com/ty202500368-yabs/pokemon-app">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=ty202500368-yabs&repo=pokemon-app&theme=tokyonight&hide_border=true" alt="pokemon-app" />
-</a>
-
-</div>
-
-<br />
-
-| Project | Role / Stack | Links |
-| :--- | :--- | :--- |
-| **Intramural Sports Event Management System** | Full-Stack Web App (`React`, `Vite`, `Node.js`, `Express`, `PostgreSQL`, `JWT`) | [Repository](https://github.com/Regz22/Intramural-Sports-Event-Management-System) |
-| **WEBD — Hiking Guide** | Frontend Web Design (`HTML5`, `CSS3`) | [Repository](https://github.com/ty202500368-yabs/WEBD) · [Live Demo](https://ty202500368-yabs.github.io/WEBD/) |
-| **intrams-webdev2** | Web Development Project | [Repository](https://github.com/ty202500368-yabs/intrams-webdev2) |
-| **pokemon-app** | Frontend API App (`React`, `Vite`, `Axios`) | [Repository](https://github.com/ty202500368-yabs/pokemon-app) |
-
----
-
 ### 🛠️ Tech Stack
 
 <div align="center">
