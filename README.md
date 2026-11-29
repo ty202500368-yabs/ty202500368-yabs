@@ -34,9 +34,6 @@
 <div align="center">
 
 <!-- Contribution Activity Graph -->
-<a href="https://github.com/ty202500368-yabs">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ty202500368-yabs&theme=tokyo-night&hide_border=true&area=true" alt="Christopher's GitHub Contribution Graph" width="50%" />
-</a>
 
 <br />
 
