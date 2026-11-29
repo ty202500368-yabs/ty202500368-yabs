@@ -21,11 +21,11 @@
 
 ---
 
-### 👨‍💻 About Me
+###  About Me
 
-- 🔭 **Role:** Full-Stack Developer focused on building clean, responsive web applications and scalable backend APIs.
-- 🌱 **Currently working with:** React, Vite, Node.js, Express, and PostgreSQL.
-- 🤝 **Open to:** Collaborating on web development projects and open-source contributions.
+-  **Role:** Full-Stack Developer focused on building clean, responsive web applications and scalable backend APIs.
+-  **Currently working with:** React, Vite, Node.js, Express, and PostgreSQL.
+-  **Open to:** Collaborating on web development projects and open-source contributions.
 
 ---
 
