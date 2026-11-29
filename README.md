@@ -88,7 +88,7 @@
 
 <div align="center">
 
-- 📧 **Email:** [ty202500368@wmsu.edu.ph](mailto:chrisyabo302@gmail.com)
+- 📧 **Email:** [chrisyabo302@gmail.com](mailto:chrisyabo302@gmail.com)
 - 💼 **LinkedIn:** [linkedin.com/in/christopher-yabo](https://www.linkedin.com/in/christopher-yabo/)
 - 🐙 **GitHub:** [github.com/ty202500368-yabs](https://github.com/ty202500368-yabs)
 
