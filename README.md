@@ -80,6 +80,10 @@
 ![Postman](https://img.shields.io/badge/Postman-1a1b27?style=for-the-badge&logo=postman&logoColor=FF6C37)
 ![ESLint](https://img.shields.io/badge/ESLint-1a1b27?style=for-the-badge&logo=eslint&logoColor=4B32C3)
 
+**AI-Assisted Development**  
+![Google Antigravity](https://img.shields.io/badge/Google_Antigravity-1a1b27?style=for-the-badge&logo=googlegemini&logoColor=7aa2f7)
+![OpenCode](https://img.shields.io/badge/OpenCode-1a1b27?style=for-the-badge&logo=opencode&logoColor=7dcfff)
+
 </div>
 
 ---
