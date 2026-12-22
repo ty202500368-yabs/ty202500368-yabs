@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 130" width="800" height="130" role="img" aria-label="DESIGN. BUILD. DEPLOY. — Christopher Yabo">
+  <defs>
+    <linearGradient id="neonHeadline" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5FF" />
+      <stop offset="50%" stop-color="#A855F7" />
+      <stop offset="100%" stop-color="#FF2E93" />
+    </linearGradient>
+    <linearGradient id="neonName" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7DF9FF" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+    <filter id="glowHeadline" x="-15%" y="-40%" width="130%" height="180%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="3" result="blur1" />
+      <feComponentTransfer in="blur1" result="softBlur1">
+        <feFuncA type="linear" slope="0.55" />
+      </feComponentTransfer>
+      <feGaussianBlur in="SourceGraphic" stdDeviation="7" result="blur2" />
+      <feComponentTransfer in="blur2" result="softBlur2">
+        <feFuncA type="linear" slope="0.35" />
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode in="softBlur2" />
+        <feMergeNode in="softBlur1" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <filter id="glowName" x="-15%" y="-40%" width="130%" height="180%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="2.5" result="blur" />
+      <feComponentTransfer in="blur" result="softBlur">
+        <feFuncA type="linear" slope="0.45" />
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode in="softBlur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <text
+    x="400"
+    y="56"
+    text-anchor="middle"
+    font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
+    font-size="42"
+    font-weight="800"
+    letter-spacing="4"
+    fill="url(#neonHeadline)"
+    filter="url(#glowHeadline)"
+  >DESIGN. BUILD. DEPLOY.</text>
+
+  <text
+    x="400"
+    y="100"
+    text-anchor="middle"
+    font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', 'Fira Code', Menlo, Consolas, monospace"
+    font-size="22"
+    font-weight="600"
+    letter-spacing="3"
+    fill="url(#neonName)"
+    filter="url(#glowName)"
+  >Christopher Yabo</text>
+</svg>
