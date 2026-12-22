@@ -70,7 +70,7 @@
 <div align="center">
 
 <a href="https://github.com/ty202500368-yabs">
-  <img src="https://github-readme-stats.vercel.app/api?username=ty202500368-yabs&show_icons=true&bg_color=0d1117&title_color=00F5FF&icon_color=A855F7&text_color=E2E8F0&border_color=1E293B&include_all_commits=true&count_private=true" alt="GitHub Stats" height="175" />
+  <img src="https://github-readme-stats.vercel.app/api?username=ty202500368-yabs&show_icons=true&bg_color=0d1117&title_color=00F5FF&icon_color=A855F7&text_color=E2E8F0&border_color=1E293B&count_private=true" alt="GitHub Stats" height="175" />
 </a>
 <a href="https://github.com/ty202500368-yabs">
   <img src="https://streak-stats.demolab.com/?user=ty202500368-yabs&background=0d1117&border=1E293B&stroke=1E293B&ring=00F5FF&fire=FF2E93&currStreakNum=00F5FF&sideNums=E2E8F0&currStreakLabel=A855F7&sideLabels=94A3B8&dates=94A3B8" alt="GitHub Streak" height="175" />
